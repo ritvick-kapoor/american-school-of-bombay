@@ -1356,8 +1356,8 @@ function viewOv(){ const S=L0(), P=LY0(), T=T0(), O=val('AY27',{}), OP=val('AY26
    <div class="hero-stats">
     <div><b>${fv('idx',S.rep)}</b><span>Reputation index, out of 100</span> ${pill('rep')}</div>
     <div><b>${fv('n',S.stu)}</b><span>Students, of 800 seats</span> ${pill('stu')}</div>
-    <div><b>${usd(S.ebitda)}</b><span>EBITDA, Sem 1</span> ${pill('ebitda')}</div>
-    <div><b>${usd(O.ebitda)}</b><span>EBITDA, AY 2026-27 outlook</span> <span class="dchip ${O.ebitda<OP.ebitda?'bad':'good'}">${dtxt('m',O.ebitda-OP.ebitda)}</span></div></div>
+    <div><b>${usd(S.rev)}</b><span>Operating revenue, Sem 1</span> ${pill('rev')}</div>
+    <div><b>${usd(S.ebitda)}</b><span>EBITDA, Sem 1</span> ${pill('ebitda')}</div></div>
    <p class="byline">Illustrative demo. AY 2025-26 matches the Aistra case note (800 students, $24.40M revenue, $7.50M EBITDA). Semester phasing, reputation measures, divisions, grades and targets are illustrative.</p></section>
   <div class="ov-sec"><div><h3>Actions for Leadership</h3><div class="side-note">The five open actions with the most at stake. <button class="linkb" id="allAct">See all ${ACTIONS.length}</button></div></div>
    <div class="act-mini">${acts.map(a=>`<button class="am" data-act="${a.id}"><span class="am-t">${esc(a.t)}</span><span class="am-o">${esc(a.owner)}</span><span class="am-d">${esc(a.due)}</span><span class="am-s"><b>${usd(Math.abs(a.stake()))}</b> ${esc(a.stakeL)}</span></button>`).join('')}</div></div>
